@@ -1,0 +1,91 @@
+version: 2
+
+seeds:
+  - name: users
+    description: User information including country, signup date, age, and platform
+    columns:
+      - name: user_id
+        description: Unique identifier for the user
+      - name: country
+        description: User's country code
+      - name: signup_date
+        description: Date the user signed up
+      - name: age
+        description: User's age
+      - name: platform
+        description: Platform user signed up on (iOS, Android, Web)
+
+  - name: events
+    description: User events including page views, clicks, impressions, and conversions
+    columns:
+      - name: event_id
+        description: Unique identifier for the event
+      - name: user_id
+        description: User who triggered the event
+      - name: event_type
+        description: Type of event (page_view, click, impression, conversion)
+      - name: timestamp
+        description: When the event occurred
+      - name: device_type
+        description: Device type (mobile, desktop, tablet)
+      - name: location_lat
+        description: Latitude of event location
+      - name: location_lon
+        description: Longitude of event location
+
+  - name: transactions
+    description: User transactions including amount, status, and payment method
+    columns:
+      - name: transaction_id
+        description: Unique identifier for the transaction
+      - name: user_id
+        description: User who made the transaction
+      - name: amount
+        description: Transaction amount
+      - name: timestamp
+        description: When the transaction occurred
+      - name: status
+        description: Transaction status (completed, pending, failed)
+      - name: payment_method
+        description: Payment method used
+
+models:
+  - name: user_transactions
+    description: Users joined with their transactions
+    columns:
+      - name: user_id
+        description: User identifier
+      - name: country
+        description: User's country
+      - name: age
+        description: User's age
+      - name: platform
+        description: User's platform
+      - name: transaction_id
+        description: Transaction identifier
+      - name: amount
+        description: Transaction amount
+      - name: status
+        description: Transaction status
+      - name: payment_method
+        description: Payment method used
+
+  - name: user_event_summary
+    description: Aggregated event counts per user by event type
+    columns:
+      - name: user_id
+        description: User identifier
+      - name: country
+        description: User's country
+      - name: platform
+        description: User's platform
+      - name: page_views
+        description: Count of page_view events
+      - name: clicks
+        description: Count of click events
+      - name: impressions
+        description: Count of impression events
+      - name: conversions
+        description: Count of conversion events
+      - name: total_events
+        description: Total count of all events

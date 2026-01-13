@@ -1,0 +1,9 @@
+user_id,country,signup_date,age,platform
+1,DE,2024-01-15,28,iOS
+2,US,2024-02-20,35,Android
+3,DE,2024-03-10,42,Web
+4,FR,2024-01-25,31,iOS
+5,UK,2024-04-05,29,Android
+6,DE,2024-02-14,38,Web
+7,ES,2024-03-20,45,iOS
+8,US,2024-01-30,33,Android
