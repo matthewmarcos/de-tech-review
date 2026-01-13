@@ -1,0 +1,11 @@
+event_id,user_id,event_type,timestamp,device_type,location_lat,location_lon
+1001,1,page_view,2024-06-01T10:00:00Z,mobile,52.5200,13.4050
+1002,1,click,2024-06-01T10:05:00Z,mobile,52.5200,13.4050
+1003,2,impression,2024-06-01T11:00:00Z,desktop,40.7128,-74.0060
+1004,3,page_view,2024-06-02T09:00:00Z,tablet,52.5200,13.4050
+1005,4,conversion,2024-06-02T14:00:00Z,mobile,48.8566,2.3522
+1006,2,click,2024-06-03T10:00:00Z,desktop,40.7128,-74.0060
+1007,5,page_view,2024-06-04T12:00:00Z,mobile,51.5074,-0.1278
+1008,6,impression,2024-06-04T15:00:00Z,desktop,52.5200,13.4050
+1009,3,conversion,2024-06-05T09:00:00Z,tablet,52.5200,13.4050
+1010,7,click,2024-06-05T11:00:00Z,mobile,40.4168,-3.7038
