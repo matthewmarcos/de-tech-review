@@ -1,0 +1,5 @@
+[
+  {"id": 1, "name": "Alice Johnson", "date_of_birth": "1990-03-15"},
+  {"id": 2, "name": "Bob Smith", "date_of_birth": "1985-07-22"},
+  {"id": 3, "name": "Carol Williams", "date_of_birth": "1978-11-08"}
+]

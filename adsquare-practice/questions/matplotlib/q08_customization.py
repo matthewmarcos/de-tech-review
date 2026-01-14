@@ -1,41 +1,10 @@
 """
-Question: matplotlib - Line Customization
-Difficulty: Easy
-Time: 2 minutes
-"""
+matplotlib - Line Color Customization
 
-import matplotlib.pyplot as plt
-import numpy as np
+Difficulty: Easy | Time: 2 minutes
 
-print("="*70)
-print("QUESTION: Changing Line Color")
-print("="*70)
-print()
-print("How do you change the line color to red?")
-print()
-print("Options:")
-print("  A) plt.plot(x, y, color='red')")
-print("  B) plt.plot(x, y, c='red')")
-print("  C) plt.plot(x, y, 'r')")
-print("  D) All of the above work")
-print()
+Multiple ways to specify line color (all valid):
 
-# Sample data
-x = np.linspace(0, 10, 100)
-y = np.sin(x)
-
-print("Sample data: sin wave")
-print()
-
-# YOUR ANSWER HERE
-answer = ""  # Fill this in: "A", "B", "C", or "D"
-
-# SOLUTION SECTION
-CORRECT_ANSWER = "D"
-EXPLANATION = """
-The correct answer is D: All of the above work
-
-Ways to specify color:
 1. color='red' or color='r' (full parameter)
 2. c='red' or c='r' (shorthand for color)
 3. 'r' as format string (combined with line/marker style)
@@ -53,21 +22,19 @@ Format strings combine color + line + marker:
 - 'go'   : Green circles (no line)
 - 'k^-'  : Black triangles with solid line
 
-COMMON GOTCHA: Thinking there's only one way to specify colors!
+Common gotcha: Thinking there's only one way to specify colors!
 """
 
-# Check answer
-input("Press ENTER to see solution...")
-print()
-print("="*70)
-print("SOLUTION")
-print("="*70)
-print(f"Correct Answer: {CORRECT_ANSWER}")
-print()
-print("Explanation:")
-print(EXPLANATION)
-print()
-print("Demonstration (close the plot window to continue):")
+import matplotlib.pyplot as plt
+import numpy as np
+
+# Sample data
+x = np.linspace(0, 10, 100)
+y = np.sin(x)
+
+print("Sample data: sin wave")
+
+# Demonstrate different ways to set color to red
 plt.figure(figsize=(12, 3))
 
 plt.subplot(1, 4, 1)

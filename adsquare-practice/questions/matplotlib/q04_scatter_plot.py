@@ -1,44 +1,11 @@
 """
-Question: matplotlib - Scatter Plot
-Difficulty: Easy
-Time: 2 minutes
-"""
+matplotlib - Scatter Plot Point Size
 
-import matplotlib.pyplot as plt
-import numpy as np
+Difficulty: Easy | Time: 2 minutes
 
-print("="*70)
-print("QUESTION: Scatter Plot Point Size")
-print("="*70)
-print()
-print("What parameter controls the SIZE of points in a scatter plot?")
-print()
-print("Options:")
-print("  A) size=")
-print("  B) s=")
-print("  C) pointsize=")
-print("  D) markersize=")
-print()
+For plt.scatter(), the parameter that controls point size is: s=
 
-# Sample data
-np.random.seed(42)
-x = np.random.randn(20)
-y = np.random.randn(20)
-
-print("Sample data (random points):")
-print(f"x: {x[:5]}... (20 points)")
-print(f"y: {y[:5]}... (20 points)")
-print()
-
-# YOUR ANSWER HERE
-answer = ""  # Fill this in: "A", "B", "C", or "D"
-
-# SOLUTION SECTION
-CORRECT_ANSWER = "B"
-EXPLANATION = """
-The correct answer is B: s=
-
-For plt.scatter(), key parameters are:
+Key parameters for plt.scatter():
 - s: Size of markers (can be scalar or array)
 - c: Color of markers (can be scalar or array for colormap)
 - marker: Marker style ('o', 's', '^', etc.)
@@ -49,31 +16,32 @@ Note the difference from plt.plot():
 - plt.scatter(): Uses 's' for size
 - plt.plot(): Uses 'markersize' or 'ms' for size
 
-Why other answers are wrong:
-- A) 'size' is not a valid parameter
-- C) 'pointsize' is not a valid parameter
-- D) 'markersize' is for plt.plot(), not plt.scatter()
+Why other approaches fail:
+- 'size' is not a valid parameter
+- 'pointsize' is not a valid parameter
+- 'markersize' is for plt.plot(), not plt.scatter()
 
-COMMON GOTCHA: Using 'size' or 'markersize' instead of 's'!
+Common gotcha: Using 'size' or 'markersize' instead of 's'!
 The 's' is in units of points^2, so s=100 gives markers roughly 10 points across.
 """
 
-# Check answer
-input("Press ENTER to see solution...")
-print()
-print("="*70)
-print("SOLUTION")
-print("="*70)
-print(f"Correct Answer: {CORRECT_ANSWER}")
-print()
-print("Explanation:")
-print(EXPLANATION)
-print()
-print("Demonstration (close the plot window to continue):")
+import matplotlib.pyplot as plt
+import numpy as np
+
+# Sample data
+np.random.seed(42)
+x = np.random.randn(20)
+y = np.random.randn(20)
+
+print("Sample data (random points):")
+print(f"x: {x} (20 points)")
+print(f"y: {y} (20 points)")
+
+# Create scatter plots with different sizes
 plt.figure(figsize=(10, 4))
 
 plt.subplot(1, 2, 1)
-plt.scatter(x, y, s=50)
+plt.scatter(x, y, s=50, marker='s')
 plt.title('s=50 (default-ish)')
 
 plt.subplot(1, 2, 2)

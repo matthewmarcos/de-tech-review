@@ -1,32 +1,10 @@
 """
-Question: matplotlib - Figure Size
-Difficulty: Easy
-Time: 2 minutes
-"""
+matplotlib - Setting Figure Size
 
-import matplotlib.pyplot as plt
-import numpy as np
+Difficulty: Easy | Time: 2 minutes
 
-print("="*70)
-print("QUESTION: Setting Figure Size")
-print("="*70)
-print()
-print("How do you set the figure size to 10 inches wide by 6 inches tall?")
-print()
-print("Options:")
-print("  A) plt.figure(figsize=(10, 6))")
-print("  B) plt.figure(size=(10, 6))")
-print("  C) plt.figure(width=10, height=6)")
-print("  D) plt.figsize(10, 6)")
-print()
-
-# YOUR ANSWER HERE
-answer = ""  # Fill this in: "A", "B", "C", or "D"
-
-# SOLUTION SECTION
-CORRECT_ANSWER = "A"
-EXPLANATION = """
-The correct answer is A: plt.figure(figsize=(10, 6))
+To set figure size to 10 inches wide by 6 inches tall:
+    plt.figure(figsize=(10, 6))
 
 figsize parameter:
 - Takes a tuple: (width, height)
@@ -43,28 +21,19 @@ Other useful figure parameters:
 - facecolor: Background color
 - edgecolor: Border color
 
-Why other answers are wrong:
-- B) 'size' is not a valid parameter; use 'figsize'
-- C) No separate width/height parameters; use tuple
-- D) No plt.figsize() function exists
+Why these don't work:
+- 'size' is not a valid parameter; use 'figsize'
+- No separate width/height parameters; use tuple
+- plt.figsize() function doesn't exist
 
-COMMON GOTCHA:
+Common gotchas:
 1. Using 'size' instead of 'figsize'
 2. Getting width/height order wrong (it's width FIRST)
 """
 
-# Check answer
-input("Press ENTER to see solution...")
-print()
-print("="*70)
-print("SOLUTION")
-print("="*70)
-print(f"Correct Answer: {CORRECT_ANSWER}")
-print()
-print("Explanation:")
-print(EXPLANATION)
-print()
-print("Demonstration (close the plot windows to continue):")
+import matplotlib.pyplot as plt
+import numpy as np
+
 x = np.linspace(0, 10, 100)
 y = np.sin(x)
 
